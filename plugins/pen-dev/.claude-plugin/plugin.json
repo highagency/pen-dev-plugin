@@ -8,6 +8,7 @@
   },
   "homepage": "https://pen.dev",
   "repository": "https://github.com/highagency/pen-dev-plugin",
+  "license": "MIT",
   "keywords": ["design", "canvas", "ui", "pen.dev"],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.pen.dev",
