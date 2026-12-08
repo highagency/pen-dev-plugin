@@ -1,0 +1,15 @@
+{
+  "name": "pen-dev",
+  "owner": {
+    "name": "pen.dev",
+    "url": "https://pen.dev"
+  },
+  "plugins": [
+    {
+      "name": "pen-dev",
+      "source": "./plugins/pen-dev",
+      "description": "Design websites, app screens, dashboards and slides on a live pen.dev canvas in your browser.",
+      "category": "design"
+    }
+  ]
+}

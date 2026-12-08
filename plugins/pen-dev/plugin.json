@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pen-dev",
+  "version": "0.1.0",
+  "description": "Design websites, app screens, dashboards and slides on a live pen.dev canvas in your browser.",
+  "author": {
+    "name": "pen.dev",
+    "url": "https://pen.dev"
+  },
+  "homepage": "https://pen.dev",
+  "keywords": ["design", "canvas", "ui", "pen.dev"]
+}
