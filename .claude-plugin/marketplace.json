@@ -1,5 +1,6 @@
 {
   "name": "pen-dev",
+  "description": "The official pen.dev plugin: design on a live pen.dev canvas from Claude.",
   "owner": {
     "name": "pen.dev",
     "url": "https://pen.dev"

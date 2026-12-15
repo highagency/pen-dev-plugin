@@ -1,6 +1,6 @@
 {
   "name": "pen-dev",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Design websites, app screens, dashboards and slides on a live pen.dev canvas in your browser.",
   "author": {
     "name": "pen.dev",
@@ -10,7 +10,7 @@
   "repository": "https://github.com/highagency/pen-dev-plugin",
   "license": "MIT",
   "keywords": ["design", "canvas", "ui", "pen.dev"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.pen.dev",
   "supportUrl": "https://docs.pen.dev",
   "privacyPolicyUrl": "https://pen.dev/privacy-policy",
